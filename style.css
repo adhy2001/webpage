@@ -1,0 +1,203 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #f9fafc;
+  color: #222;
+  overflow-x: hidden;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 10px 20px;
+  border-bottom: 1px solid #ddd;
+  position: relative;
+  z-index: 1001;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  height: 40px;
+  margin-right: 10px;
+}
+
+.logo h1 {
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.logo span {
+  color: #3067f0;
+}
+
+.header-buttons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.submit-btn {
+  background-color: #3067f0;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+.menu-btn {
+  background-color: transparent;
+  border: 1px solid #3067f0;
+  color: #3067f0;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 1rem;
+  padding: 6px 10px;
+}
+
+/* Overlay */
+#overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,0.4);
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+  z-index: 1000;
+}
+
+#overlay.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Sidebars */
+.sidebar, .notice-board {
+  position: fixed;
+  top: 60px;
+  width: 260px;
+  height: calc(100% - 60px);
+  background: white;
+  padding: 20px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+  z-index: 1001;
+}
+
+/* Journey Board (Left Popup) */
+.sidebar {
+  left: -270px;
+  border-right: 1px solid #ddd;
+}
+.sidebar.active {
+  left: 0;
+}
+
+/* Notice Board (Right Popup) */
+.notice-board {
+  right: -270px;
+  border-left: 1px solid #ddd;
+}
+.notice-board.active {
+  right: 0;
+}
+
+.sidebar h3, .notice-board h3 {
+  margin-top: 0;
+  color: #2b4de6;
+}
+
+.sidebar ul, .notice-board ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar ul li, .notice-board ul li {
+  margin: 10px 0;
+  color: #333;
+  font-size: 0.95rem;
+}
+
+/* Main Content */
+.content {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Card Design */
+.card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+}
+
+.card h2 {
+  color: #3067f0;
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.card p {
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+
+iframe {
+  width: 100%;
+  height: 250px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+/* Threadbuild Layout */
+.thread-box {
+  background: #f5f7ff;
+  border: 1px solid #cdd5ff;
+  border-radius: 8px;
+  padding: 15px;
+  margin-top: 10px;
+}
+
+.thread-box h3 {
+  color: #2b4de6;
+  margin-bottom: 10px;
+}
+
+textarea {
+  width: 100%;
+  min-height: 80px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  padding: 8px;
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+  resize: vertical;
+}
+
+.add-btn {
+  background-color: #2b4de6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  margin-right: 5px;
+}
